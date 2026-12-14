@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Busan Running MAP" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>다대포 노을런</name></metadata>
+  <wpt lat="35.047889" lon="128.966139"><name>다대포해수욕장 러너지원공간</name></wpt>
+  <wpt lat="35.0525" lon="128.9628"><name>노을정 휴게소</name></wpt>
+  <wpt lat="35.0608" lon="128.9636"><name>홍티1교</name></wpt>
+  <wpt lat="35.0705" lon="128.9622"><name>고니나루쉼터 방면</name></wpt>
+  <trk>
+    <name>다대포 노을런</name>
+    <trkseg>
+      <trkpt lat="35.0481" lon="128.96623"></trkpt>
+      <trkpt lat="35.04843" lon="128.96505"></trkpt>
+      <trkpt lat="35.04981" lon="128.96571"></trkpt>
+      <trkpt lat="35.05006" lon="128.96633"></trkpt>
+      <trkpt lat="35.05226" lon="128.9651"></trkpt>
+      <trkpt lat="35.05142" lon="128.96287"></trkpt>
+      <trkpt lat="35.05227" lon="128.96234"></trkpt>
+      <trkpt lat="35.05245" lon="128.96283"></trkpt>
+      <trkpt lat="35.05253" lon="128.96304"></trkpt>
+      <trkpt lat="35.05227" lon="128.96234"></trkpt>
+      <trkpt lat="35.05142" lon="128.96287"></trkpt>
+      <trkpt lat="35.05283" lon="128.96654"></trkpt>
+      <trkpt lat="35.05457" lon="128.9647"></trkpt>
+      <trkpt lat="35.05502" lon="128.96469"></trkpt>
+      <trkpt lat="35.0553" lon="128.96414"></trkpt>
+      <trkpt lat="35.05827" lon="128.96569"></trkpt>
+      <trkpt lat="35.0587" lon="128.96566"></trkpt>
+      <trkpt lat="35.05916" lon="128.96469"></trkpt>
+      <trkpt lat="35.06004" lon="128.96568"></trkpt>
+      <trkpt lat="35.06076" lon="128.96528"></trkpt>
+      <trkpt lat="35.06239" lon="128.96536"></trkpt>
+      <trkpt lat="35.06286" lon="128.9633"></trkpt>
+      <trkpt lat="35.06247" lon="128.96284"></trkpt>
+      <trkpt lat="35.06203" lon="128.96295"></trkpt>
+      <trkpt lat="35.06188" lon="128.96234"></trkpt>
+      <trkpt lat="35.06129" lon="128.96195"></trkpt>
+      <trkpt lat="35.061" lon="128.96221"></trkpt>
+      <trkpt lat="35.06129" lon="128.96195"></trkpt>
+      <trkpt lat="35.06188" lon="128.96234"></trkpt>
+      <trkpt lat="35.06203" lon="128.96295"></trkpt>
+      <trkpt lat="35.06247" lon="128.96284"></trkpt>
+      <trkpt lat="35.06286" lon="128.9633"></trkpt>
+      <trkpt lat="35.06255" lon="128.96385"></trkpt>
+      <trkpt lat="35.06251" lon="128.96521"></trkpt>
+      <trkpt lat="35.06169" lon="128.96546"></trkpt>
+      <trkpt lat="35.06076" lon="128.96528"></trkpt>
+      <trkpt lat="35.06004" lon="128.96568"></trkpt>
+      <trkpt lat="35.05916" lon="128.96469"></trkpt>
+      <trkpt lat="35.05888" lon="128.96278"></trkpt>
+      <trkpt lat="35.05767" lon="128.96197"></trkpt>
+      <trkpt lat="35.05691" lon="128.9609"></trkpt>
+      <trkpt lat="35.05611" lon="128.96071"></trkpt>
+      <trkpt lat="35.05517" lon="128.96102"></trkpt>
+      <trkpt lat="35.05383" lon="128.96032"></trkpt>
+      <trkpt lat="35.05308" lon="128.9594"></trkpt>
+      <trkpt lat="35.05181" lon="128.95924"></trkpt>
+      <trkpt lat="35.05172" lon="128.95898"></trkpt>
+      <trkpt lat="35.0528" lon="128.95806"></trkpt>
+      <trkpt lat="35.06713" lon="128.95432"></trkpt>
+      <trkpt lat="35.06754" lon="128.95662"></trkpt>
+      <trkpt lat="35.07122" lon="128.95566"></trkpt>
+      <trkpt lat="35.07207" lon="128.96034"></trkpt>
+      <trkpt lat="35.07135" lon="128.96239"></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
